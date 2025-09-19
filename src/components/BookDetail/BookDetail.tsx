@@ -14,7 +14,6 @@ export default function BookDetail({book}: {book: Book}){
                 {book.tags!.map((tag) =>(
                     <li>{tag}</li>
                 ))}
-              <li>Revolutions</li>
             </ul>
 
             <p className="detail__desc">
